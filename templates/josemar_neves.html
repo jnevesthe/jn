@@ -3,10 +3,10 @@
 
 {% block title %}Josemar Neves — {% trans "Técnico de Eletrónica e Telecomunicações & Web Developer" %}{% endblock %}
 
-{% block meta_description %}Josemar Neves — Técnico de Eletrónica e Telecomunicações e Web Developer em Luanda, Angola. Projetos com Arduino, ESP32 e desenvolvimento web em Django.{% endblock %}
+{% block meta_description %}Josemar Manuel Monteiro Neves (Josemar Neves) — Técnico de Eletrónica e Telecomunicações e Web Developer em Luanda, Angola. Projetos com Arduino, ESP32 e desenvolvimento web em Django.{% endblock %}
 
 {% block extra_head %}
-<meta property="og:title" content="Josemar Neves — Técnico de Eletrónica e Telecomunicações & Web Developer">
+<meta property="og:title" content="Josemar Manuel Monteiro Neves (Josemar Neves) — Técnico de Eletrónica e Telecomunicações & Web Developer">
 <meta property="og:description" content="Josemar Neves — Técnico de Eletrónica e Telecomunicações e Web Developer em Luanda, Angola. Projetos com Arduino, ESP32 e desenvolvimento web em Django.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="{{ request.build_absolute_uri }}">
@@ -16,7 +16,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Josemar Neves",
+  "name": "Josemar Manuel Monteiro Neves",
   "jobTitle": "Técnico de Eletrónica e Telecomunicações & Web Developer",
   "url": "{{ request.build_absolute_uri }}",
   {% if site.foto_perfil %}"image": "{{ site.foto_perfil.url }}",{% endif %}
@@ -25,7 +25,7 @@
     "addressLocality": "Luanda",
     "addressCountry": "AO"
   },
-  "knowsAbout": ["Arduino", "ESP32", "Eletrónica", "Django", "Desenvolvimento Web"],
+  "knowsAbout": ["Arduino", "ESP32", "Eletrónica", "Django", "Desenvolvimento Web", "Sistemas Embarcados", "Programação"],
   "sameAs": [
     {% if site.github %}"{{ site.github }}"{% if site.linkedin or site.youtube or site.tiktok %},{% endif %}{% endif %}
     {% if site.linkedin %}"{{ site.linkedin }}"{% if site.youtube or site.tiktok %},{% endif %}{% endif %}
@@ -141,7 +141,7 @@
 <div class="page-body">
   <h2>{% trans "Sobre mim" %}</h2>
   <p>
-    {% blocktrans %}Sou Josemar Neves, Técnico de Eletrónica e Telecomunicações e programador, baseado em Luanda, Angola.
+    {% blocktrans %}Sou Josemar Manuel Monteiro Neves, Técnico de Eletrónica e Telecomunicações e programador, baseado em Luanda, Angola.
     Trabalho na intersecção entre hardware e software — de um lado, projetos com Arduino e ESP32 (sensores,
     automação, sistemas embarcados); do outro, desenvolvimento web com Django, Flask e PostgreSQL, com
     projetos publicados em produção na Vercel.{% endblocktrans %}
